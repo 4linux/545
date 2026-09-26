@@ -415,7 +415,7 @@
 
     - name: Instala certificado CA do Registry
       copy:
-        src: files/ca.crt
+        src: files/registry.crt
         dest: /etc/docker/certs.d/registry:5000/ca.crt
         owner: root
         group: root
